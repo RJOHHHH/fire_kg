@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+
+# IDE
+.vscode/settings.json
+.idea/
+.claude/
+*.swp
+*.swo
+frontend-vue/node_modules/
+frontend-vue/dist/
+
+# Environment
+.env
+backend/.env
+
+# Runtime data
+data/
+backend/data/
+backend/chroma_data/
+backend/storage/
+*.sqlite3
+*.log
+.codex-runlogs/
+
+# Tests
+.pytest_cache/
+htmlcov/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temp
+~$*.docx
+*.tmp
+
+# Generated screenshots and local inspection artifacts
+frontend-vue/*.png
+frontend-vue/*.jpg
+frontend-vue/*.jpeg
+frontend-vue/*.webp
